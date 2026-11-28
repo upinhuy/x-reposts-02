@@ -1,9 +1,9 @@
 // makefun-x-reposts-02 — entry program (Node 22, standard library only).
 //
-// The entry itself is seven quote posts on X, all from one public account
+// The entry itself is ten quote posts on X, all from one public account
 // (@Clay99Mrx), each quoting a different post of @makefunai's pool, with
 // make.fun / @makefunai and the entrant's play code in each post's own words.
-// POSTS.json at the repository root names those seven posts.
+// POSTS.json at the repository root names those ten posts.
 //
 // All this program has to do is copy POSTS.json from the repository into
 // /output, where the house reads it and then reads the posts themselves
